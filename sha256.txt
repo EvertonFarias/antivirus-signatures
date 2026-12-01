@@ -1,4 +1,4 @@
-#version=202611301351
+#version=202612012119
 # Base de ameacas do MeowGuard: <sha256>;<nome> | pkg:<pacote>;<nome> | cert1:<sha1>;<nome>
 # Fontes: ESET malware-ioc (BSD-2-Clause, (c) ESET spol. s r.o.); Echap stalkerware-indicators (CC BY 4.0)
 0010ccb822538d1881c61be874af49382c44b6c9cb665081cf0f672cbed5b6a5;ESET.turla
@@ -1279,6 +1279,7 @@
 4045f13aac3c1bf8bc8aacfe5091cc53ac5872b38e43ca17c350bde2f0daa8fa;ESET.polonium
 404da44dac7c0c62ae76b38bbbd477efc7fb7ce3ae4329e01f31a1b5f7f8c2f1;ESET.spalax
 4053b9fd02f60e003857def35d18a9bcf39883262771426670c81acc2bdbb1b2;ESET.gentlemen
+405e5db480051b5ec14886d8089bf47577a4e0e2be21119eef2eefd8ab4b1f74;ESET.tzrat
 4061b797be0d8a2862c9215afcd10b84a15cae8e8dadf1ca1cb2108029cd71f0;ESET.bandook
 40632efe4d505cad53746150ee3f7e356f67f6e79079ed73a0d31311912037f1;ESET.dukes
 408be86000f6c7229aa13c348c2cc02a23f91f06b563b2b295c1403d8537fdb7;ESET.polonium
@@ -2231,6 +2232,7 @@
 6e577042fe47a87a18e1ca6de35e562b64d308c45b31ad1dd9a2d8531270d3e8;ESET.asyncrat
 6e5a89b4f161529e233f342abc048c2e6584eb7a93f4feac258a34e992b66ee1;ESET.windigo
 6e712712592080e3292c7197c23f9da061f85a89f5d4e7ec9c13fa92094513d5;ESET.gamaredon
+6e7c435eb3a492dc11fce7660b8c833a5cb27f3d7f394ee39e1c2bd5194011d9;ESET.tzrat
 6e7d7e285063dd1ade2e9be45ebadc8bbdef7fd0e2605f3957146e29530b08a9;ESET.groundbait
 6e862536f2ffab525da65f6c3f95624282ca5ba8d3bc31c761e8c3814f7589e4;ESET.vadokrist
 6e8b49cf70bf854e8c59c7d27cefa89406caf8978461190dabb86dafcd8554e1;ESET.edr_killers
