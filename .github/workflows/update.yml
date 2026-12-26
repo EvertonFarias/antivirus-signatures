@@ -86,7 +86,7 @@ jobs:
             curl -fsSL -o _site/domains.bin.sig https://evertonfarias.github.io/antivirus-signatures/domains.bin.sig || true
           fi
 
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         if: ${{ !cancelled() }}
         with:
           path: _site
