@@ -1,4 +1,4 @@
-#version=202701011115
+#version=202701021030
 # Base de ameacas do MeowGuard: <sha256>;<nome> | pkg:<pacote>;<nome> | cert1:<sha1>;<nome>
 # Fontes: ESET malware-ioc (BSD-2-Clause, (c) ESET spol. s r.o.); Echap stalkerware-indicators (CC BY 4.0)
 0010ccb822538d1881c61be874af49382c44b6c9cb665081cf0f672cbed5b6a5;ESET.turla
@@ -5103,6 +5103,7 @@ cert1:2fd8bef4081f126d4da655b40e9fc63f116dd857;Stalkerware.Reptilicus
 cert1:317a9577a5b2d0930d06e0d8d7427e2f8fcad29d;Stalkerware.Spyone
 cert1:31a6ececd97cf39bc4126b8745cd94a7c30bf81c;Stalkerware.TheTruthSpy
 cert1:32570ad62b2df951a67251acb49e39e96b8a43ba;Stalkerware.BosSpy
+cert1:32bdb3c30fe522e8233d7062240250cd10f095a6;Stalkerware.Stalkerware
 cert1:32f6e28dd3e2e61ed94446591e31f89aee3a9bd2;Stalkerware.Spyone
 cert1:3397c095ead93b13cc5b9979d1f3b4faef1d194c;Stalkerware.AndroidPolice
 cert1:339b5c1746a1cdea945d51bbe967c1320ae73cc4;Stalkerware.AndroidPolice
@@ -5166,6 +5167,7 @@ cert1:5407e1cc26f28d6024e0384693045aea2b24c5da;Stalkerware.AndroidPolice
 cert1:54e4d1acda9e3071d27aa7b6470e23f75bf1380b;Stalkerware.AndroidPolice
 cert1:554137dee63be07ce9687c5886244954277227f5;Stalkerware.TrackMyPhones
 cert1:558765849658a3821fe4054ed2c1ff6e28b4b8a0;Stalkerware.AndroidMonitor
+cert1:56b68386185872b233c454729f3464551d3f9b82;Stalkerware.Hoverwatch
 cert1:56bd8eb8a20904e4766d99f6d38d87466c44b114;Stalkerware.RealtimeSpy
 cert1:56c8fa19250edba1a91a37f500da91fbc0657b1f;Stalkerware.SpyMug
 cert1:56ef5244378fb6b4ef82d2b9e99bf41f7b97d93a;Stalkerware.TheTruthSpy
@@ -5245,6 +5247,7 @@ cert1:79c395148c34f0826e04b37a6632a53a7977a1aa;Stalkerware.Spy24
 cert1:7a22eb86fd8d817ed7bfaa03e7a280a03af20779;Stalkerware.XDSpy
 cert1:7a55c057800823f710bf32a7d9865b300777e2d5;Stalkerware.AndroidPolice
 cert1:7afd651f96c7c938351396a53895c3c0704f6b96;Stalkerware.HelloSpy
+cert1:7cee1aff4d194a7e0585e1554ae392c19227e77b;Stalkerware.ClevGuard
 cert1:7d0f4308b87223aeeffa65060f0f752e84d363be;Stalkerware.AndroidPolice
 cert1:7d9edde23b4d3d7ac459b06ecebe8ea1350d4f8f;Stalkerware.AndroidPolice
 cert1:7ded7756c3dbe351a23be061e989273888414fe6;Stalkerware.AndroidPolice
@@ -5378,6 +5381,7 @@ cert1:bc693b48b7ec988e275cf9e1cdaa1447a31717d9;Stalkerware.Cerberus
 cert1:bca2bcb87f6e28fb403ced643311b135ca0dc0a2;Stalkerware.AiSpyer
 cert1:bd3986483d9b962b029d65bf34bf4b7c568ff204;Stalkerware.AndroidPolice
 cert1:bef28cc19adfbeadc95137a2bd5035b6046666e9;Stalkerware.AndroidPolice
+cert1:bfb0c1872c08770ff24c0f982de5bc535dd75585;Stalkerware.ClevGuard
 cert1:bfc4c15e35e3506095b42e2b428e4016b1ffa1ab;Stalkerware.iMonitorSpy
 cert1:bff94895a64aeb38b5278bc41b1db242cd82da62;Stalkerware.TheWiSpy
 cert1:c1d83f5ffe3ec319ff103ec7346cddf218b5634d;Stalkerware.iKeyMonitor
@@ -5586,6 +5590,7 @@ pkg:com.android.core.mngz;Stalkerware.Snoopza
 pkg:com.android.core.mnt;Stalkerware.Hoverwatch
 pkg:com.android.core.mnta;Stalkerware.Hoverwatch
 pkg:com.android.core.mntah;Stalkerware.Hoverwatch
+pkg:com.android.core.mntay;Stalkerware.Hoverwatch
 pkg:com.android.core.mntb;Stalkerware.Hoverwatch
 pkg:com.android.core.mntd;Stalkerware.Hoverwatch
 pkg:com.android.core.mnte;Stalkerware.Hoverwatch
